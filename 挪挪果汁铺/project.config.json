@@ -1,0 +1,20 @@
+{
+  "description": "挪挪果汁铺 · 微信原生小游戏",
+  "compileType": "game",
+  "appid": "touristappid",
+  "projectname": "%E6%8C%AA%E6%8C%AA%E6%9E%9C%E6%B1%81%E9%93%BA",
+  "libVersion": "latest",
+  "simulatorType": "wechat",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": true,
+    "nodeModules": false,
+    "compileHotReLoad": false,
+    "uploadWithSourceMap": false
+  },
+  "packOptions": { "ignore": [], "include": [] },
+  "condition": {}
+}

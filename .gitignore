@@ -1,0 +1,36 @@
+# 微信开发者工具个人配置和本地授权文件
+project.private.config.json
+miniprogram_npm/
+*.pem
+*.p12
+*.pfx
+*.key
+*.keystore
+*.mobileprovision
+.env
+.env.*
+!.env.example
+*.local.json
+*.secret.json
+.npmrc
+
+# 工具依赖和临时产物
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.zip
+*.tar.gz
+/挪挪果汁铺-开发资料/跨网络试玩/网页版/
+
+# 二维码、地址和口令按本机局域网临时生成
+/挪挪果汁铺-开发资料/手机试玩/preview.json
+/挪挪果汁铺-开发资料/手机试玩/stop.flag
+/挪挪果汁铺-开发资料/手机试玩/手机扫码试玩.html
+/挪挪果汁铺-开发资料/手机试玩/局域网试玩二维码.png

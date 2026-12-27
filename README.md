@@ -42,3 +42,11 @@ python "挪挪果汁铺-开发资料/tools/package.py"
 - 构建公网版时，在开发资料目录安装 `terser`，然后运行 `node tools/build-online.cjs`。构建结果位于 `跨网络试玩/网页版/`。将该目录的内容发布到 `gh-pages` 分支根目录可更新 GitHub Pages 试玩版。
 - Windows 局域网调试可使用 [手机试玩](./挪挪果汁铺-开发资料/手机试玩/使用说明.txt) 里的启动脚本。本机地址、会话口令和临时二维码不纳入版本控制。附带的 [Segno 1.6.6 许可](./挪挪果汁铺-开发资料/手机试玩/segno/LICENSE) 仅适用于对应的二维码组件。
 - 标题绘制工具中的 [字形轮廓](./挪挪果汁铺-开发资料/tools/glyphs.json) 来自 [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc)，对应的 [SIL Open Font License 1.1](./挪挪果汁铺-开发资料/tools/OFL-NotoSansSC.txt) 仅适用于该字体材料。
+
+## 代码许可与素材范围
+
+[MIT + NO CLAUDE（MITNC-1.0）](./LICENSE) 是一份源码可见许可，仅适用于 hust-changge 拥有版权且有权授权的原创代码。符合许可条件的使用者可商用，复制、修改和分发时须遵守声明保留和第 2 节的传递要求。
+
+第 2 节排除 Anthropic、其关联方及该节定义的其他主体和系统。独立使用者可按第 2(c) 节为自身与 Anthropic 无关的目的选择工具，这不会赋予 Anthropic 或其关联方使用作品的权利。
+
+美术、图片、字体与字形、音效、音乐、其他音视频、文档、文案、数据等素材以及第三方软件和依赖均不在本许可范围内，即使已嵌入代码或随包分发。既有许可、声明和此前授予的权利继续有效。[Segno](挪挪果汁铺-开发资料/手机试玩/segno/LICENSE) 和 [Noto Sans SC 字形](挪挪果汁铺-开发资料/tools/OFL-NotoSansSC.txt) 分别沿用 BSD-3-Clause 和 SIL OFL 1.1。
